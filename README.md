@@ -125,3 +125,11 @@ surcharger localement, notamment pour :
 ## Licence
 
 Aucune licence open source n'est actuellement déclarée dans le projet.
+
+
+## Images
+<img width="1882" height="912" alt="image" src="https://github.com/user-attachments/assets/9f4bf2df-34e9-4a29-972f-92f33cb06b2d" />
+
+<img width="1886" height="910" alt="image" src="https://github.com/user-attachments/assets/a38328d2-086c-4a04-8374-2090a3dba78a" />
+
+
